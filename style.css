@@ -1,0 +1,29 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: lightblue;
+}
+
+h1,h2 {
+    color: red;
+    font-style: italic;
+}
+
+#p1 {
+    color: aqua;
+}
+
+.p2 {
+    color: blueviolet;
+}
+
+.tampil {
+    font-weight: bold;
+}
+
+ul li a {
+    color: blue;
+}
+
+ol li a {
+    color: darkgreen;
+}
